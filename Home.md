@@ -15,6 +15,7 @@ _Actions:_
 2. Ask what questions they'd like answered
 3. Define 
 3. Research & write up predictive analytics model for NYC Community Centers/schools 
+4. Research what other data collected might benefit insights in this realm
 4. Do test on data from other cities datasets concerning: programs in community outreach, afterschool programs, extracurricular programs, programs supporting the schools. 
 5. Summarize plan & hypothesis
 6. See if we can work with pro bono data teams and also the Mayor's Office of Data Analytics. 
