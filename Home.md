@@ -5,20 +5,43 @@ Scientific tools and techniques:
 * Utilize Predictive analytics, advanced analytics to make predictions about unknown future events. Using data mining, statistics, modeling, machine learning, and artificial intelligence to analyze current data to make predictions about future.
 
 **Community Center Project Summary:**
+
 _Main Objection:_ 
 How can NYC community centers operationalized Predictive Analytics for youth success, create a pilot program, analytics model to identify environmental variables that help predict where issues are likely to develop harming a child’s growth and upward mobility in society. 
 
-_Actions: _
-Compiling data from other cities datasets concerning programs in community outreach, afterschool programs,  extracurricular programs, programs supporting the schools and the correllation between the proximity of these programs, how widely used the programs are with the rate of violence graduation rates in cities areas. Look at open source data from other states/cities. look for patterns
-See if we can work with pro bono data teams and also the Mayor's Office of Data Analytics. 
-building multi-use, multi-benefit infrastructure.. 
-sk Thomas about questions they need answered / issues they have / ask others for help on how to do it ASAP
+_Actions:_
+1. Research What data & insights community centers & Thoma's/Georges's specific community center/School uses 
+2. Ask what questions they'd like answered
+3. Research & write up predictive analytics model for NYC Community Centers/schools 
+4. Dotest on data from from other cities datasets concerning: programs in community outreach, afterschool programs, extracurricular programs, programs supporting the schools. 
+5. Summarize plan & hypothesis
+6. See if we can work with pro bono data teams and also the Mayor's Office of Data Analytics. 
 
-studies is to make a single hypothesis, gather data to test it, and analyze the results to see if it holds up. 
+**Research Summary**
+1.build multi-use, multi-benefit infrastructure.. 
 
+**Hypothesis**
 
-Datasets: 
-Chicago 
-https://data.cityofchicago.org/Education/Connect-Chicago-Locations/bmus-hp7e/data - shows proximity (can we see how many people utilize the service) how much do the people make in these areas/are they close to schools? Check map data too
-https://data.cityofchicago.org/Health-Human-Services/Public-Health-Services-Chicago-Primary-Care-Commun/cjg8-dbka/data - how many peopel attend/how good are these areas since these places were created/ are they preventative? 
-http://www.govtech.com/data/How-to-Do-Data-Analytics-in-Government.html
+**Questions**
+_Others_
+1. What data do you currently capture? How frequently? How (what tech)?
+2. Where is the data stored? How is it used? 
+3. What questions would you like answered from data? What issues always arise that you would like more insight into? 
+3. What metrics and variables would you like to track (that are important for the sucess rate of your students).
+_Me_
+1.How widely used are the programs, percentage? 
+2. Are the rate of violence graduation rates in cities areas. 
+3. What patterns arise in other city community datasets 
+
+**Analyze & Model**
+
+**Datasets**
+_NYC_
+_Chicago _
+* https://data.cityofchicago.org/Education/Connect-Chicago-Locations/bmus-hp7e/data - shows proximity (can we see how many people utilize the service) how much do the people make in these areas/are they close to schools? Check map data too
+* https://data.cityofchicago.org/Health-Human-Services/Public-Health-Services-Chicago-Primary-Care-Commun/cjg8-dbka/data - how many peopel attend/how good are these areas since these places were created/ are they preventative? 
+* http://www.govtech.com/data/How-to-Do-Data-Analytics-in-Government.html
+_Boston _
+_LA_
+_Atlanta_
+
