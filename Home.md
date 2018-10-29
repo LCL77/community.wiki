@@ -13,7 +13,7 @@ How can NYC community centers operationalized Predictive Analytics for youth suc
 _Actions:_
 1. Research What data & insights community centers & Thoma's/Georges's specific community center/School uses 
 2. Ask what questions they'd like answered
-3. Define 
+3. Define what machine learning or deep learning / Iot tech can be implemented cheaply 
 3. Research & write up predictive analytics model for NYC Community Centers/schools 
 4. Research what other data collected might benefit insights in this realm
 4. Do test on data from other cities datasets concerning: programs in community outreach, afterschool programs, extracurricular programs, programs supporting the schools. 
