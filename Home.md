@@ -5,8 +5,10 @@ Scientific tools and techniques:
 * Utilize Predictive analytics, advanced analytics to make predictions about unknown future events. Using data mining, statistics, modeling, machine learning, and artificial intelligence to analyze current data to make predictions about future.
 
 **Community Center Project Summary:**
-Main Objection: How can NYC community centers operationalized its Predictive Analytics for youth success, creating a pilot program”- analytics model to identify environmental variables that help predict where issues is likely to develop harming a child’s growth and upward mobility in society. 
-Actions: 
+_Main Objection:_ 
+How can NYC community centers operationalized Predictive Analytics for youth success, create a pilot program, analytics model to identify environmental variables that help predict where issues are likely to develop harming a child’s growth and upward mobility in society. 
+
+_Actions: _
 Compiling data from other cities datasets concerning programs in community outreach, afterschool programs,  extracurricular programs, programs supporting the schools and the correllation between the proximity of these programs, how widely used the programs are with the rate of violence graduation rates in cities areas. Look at open source data from other states/cities. look for patterns
 See if we can work with pro bono data teams and also the Mayor's Office of Data Analytics. 
 building multi-use, multi-benefit infrastructure.. 
