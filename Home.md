@@ -1,10 +1,10 @@
-**Data Toolkit: **
+**Data Toolkit:**
 Scientific tools and techniques:
 * mathematical, computational, visual, analytic, statistical, experimental, problem definition, model-building and validation, etc. to derive discoveries, insights, and value from data collections.” 
 * The gold standard of scientific studies is to make a single hypothesis, gather data to test it, and analyze the results to see if it holds up. 
 * Utilize Predictive analytics, advanced analytics to make predictions about unknown future events. Using data mining, statistics, modeling, machine learning, and artificial intelligence to analyze current data to make predictions about future.
 
-Community Center Project Summary: 
+**Community Center Project Summary:**
 Main Objection: How can NYC community centers operationalized its Predictive Analytics for youth success, creating a pilot program”- analytics model to identify environmental variables that help predict where issues is likely to develop harming a child’s growth and upward mobility in society. 
 Actions: 
 Compiling data from other cities datasets concerning programs in community outreach, afterschool programs,  extracurricular programs, programs supporting the schools and the correllation between the proximity of these programs, how widely used the programs are with the rate of violence graduation rates in cities areas. Look at open source data from other states/cities. look for patterns
